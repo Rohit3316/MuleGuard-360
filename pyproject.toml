@@ -12,7 +12,8 @@ dependencies = [
     "numpy",
     "pydantic-settings",
     "python-dotenv",
-    "psycopg[binary]"
+    "psycopg[binary]",
+    "kafka-python"
 ]
 
 [project.optional-dependencies]

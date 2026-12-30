@@ -1,0 +1,62 @@
+[
+    {
+        "model": "with_heuristics_default",
+        "dataset": "with_heuristics",
+        "class_weight": "default",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "pr_auc": 0.9999999999999999,
+        "roc_auc": 1.0,
+        "true_negatives": 90,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 10
+    },
+    {
+        "model": "with_heuristics_balanced",
+        "dataset": "with_heuristics",
+        "class_weight": "balanced",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "pr_auc": 0.9999999999999999,
+        "roc_auc": 1.0,
+        "true_negatives": 90,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 10
+    },
+    {
+        "model": "without_heuristics_default",
+        "dataset": "without_heuristics",
+        "class_weight": "default",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "pr_auc": 0.9999999999999999,
+        "roc_auc": 1.0,
+        "true_negatives": 90,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 10
+    },
+    {
+        "model": "without_heuristics_balanced",
+        "dataset": "without_heuristics",
+        "class_weight": "balanced",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "pr_auc": 0.9999999999999999,
+        "roc_auc": 1.0,
+        "true_negatives": 90,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 10
+    }
+]

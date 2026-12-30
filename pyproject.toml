@@ -14,7 +14,10 @@ dependencies = [
     "python-dotenv",
     "psycopg[binary]",
     "kafka-python",
-    "pyspark==3.5.5"
+    "pyspark==3.5.5",
+    "networkx",
+    "matplotlib",
+    "tabulate"
 ]
 
 [project.optional-dependencies]

@@ -1,0 +1,5 @@
+model,dataset,class_weight,accuracy,precision,recall,f1_score,pr_auc,roc_auc,true_negatives,false_positives,false_negatives,true_positives
+with_heuristics_default,with_heuristics,default,1.0,1.0,1.0,1.0,0.9999999999999999,1.0,90,0,0,10
+with_heuristics_balanced,with_heuristics,balanced,1.0,1.0,1.0,1.0,0.9999999999999999,1.0,90,0,0,10
+without_heuristics_default,without_heuristics,default,1.0,1.0,1.0,1.0,0.9999999999999999,1.0,90,0,0,10
+without_heuristics_balanced,without_heuristics,balanced,1.0,1.0,1.0,1.0,0.9999999999999999,1.0,90,0,0,10

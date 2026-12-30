@@ -48,3 +48,10 @@ logs/*
 
 # OS
 .DS_Store
+
+# Generated quarantine data
+data/quarantine/*
+!data/quarantine/.gitkeep
+
+# Generated model prediction reports
+reports/logistic_regression/*_predictions.csv
